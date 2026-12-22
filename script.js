@@ -93,6 +93,15 @@ const newsletters = [
         file: 'pdfs/vol10.pdf',
         size: '1.8 MB',
         color: 'linear-gradient(135deg, #2E7D32, #66BB6A)'
+    },
+    {
+        vol: 11,
+        date: '2026.12',
+        title: '앤가네 분식 vol.11',
+        desc: '한 해를 마무리하며 전하는 열한 번째 이야기. 연말의 앤비젼 소식을 담았습니다.',
+        file: 'pdfs/vol11.pdf',
+        size: '3.9 MB',
+        color: 'linear-gradient(135deg, #C62828, #EF5350)'
     }
 ];
 
